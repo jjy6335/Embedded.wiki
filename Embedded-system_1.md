@@ -21,8 +21,10 @@
 ![pasted image 0 (1)](https://github.com/user-attachments/assets/bd38141f-7700-4049-944e-b82620201a2f)
 - Micro Processor: CPU에 최소한의 주변 장치(메모리, FPU 등)를 포함, 산술 연산 위주
 ![pasted image 0 (2)](https://github.com/user-attachments/assets/e1c52a31-3e0b-4bdb-a50e-30a62d8ea093)
-- DSP: Micro Controller for Digital Signal Processing, 입출력 제어 사용
-![pasted image 0 (3)](https://github.com/user-attachments/assets/20d1a143-24fa-4f39-b1ff-ea1297b27714)
+
+- SoC(System on Chip): 프로세서,메모리,입출력 장치,그래픽 처리 유닛 등 다양한 컴퓨터 부품이 하나의 칩에 통합된 형태.
+    * 고성능과 낮은 전력 소비, 작은 크기로 모바일 기기와 임베디드 시스템에서 널리 사용
+
 
 > ### 임베디드 시스템의 특징
 * 기능이 제한적
