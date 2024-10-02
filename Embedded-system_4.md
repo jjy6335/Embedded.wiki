@@ -122,11 +122,11 @@
 
 ### Raspberry Pi 실습
 
-1. 라즈베리파이 연결 후 Programming -> Thonny 실행
+1. 라즈베리파이 연결 후 Programming -> `Thonny` 실행
 
 ![1002-1](https://github.com/user-attachments/assets/3f7c1134-8887-486b-bc53-3b8b6910c864)
 
-2. Thonny 실행 후 회로 구성 ->  코드 입력 -> Run  -> 결과 확인
+2. Thonny 실행 후 `회로 구성` -> ` 코드 입력` -> `Run`  -> 결과 확인
 
 ![1002-3](https://github.com/user-attachments/assets/b33a183d-543d-43ac-ad06-32e859f3b2d8)
 
@@ -165,7 +165,7 @@ https://github.com/user-attachments/assets/4ed19847-9f42-470c-a187-e233e9182cf7
 ![KakaoTalk_20241002_204624094](https://github.com/user-attachments/assets/0a11b5d5-b1bb-4533-afe0-9da271bd4afd)
 
 
-소스 코드 작성
+**소스 코드 작성**
 
 ![1002-5](https://github.com/user-attachments/assets/206752e4-e58e-4ee7-93b0-ceb49c84a040)
 
@@ -193,7 +193,7 @@ https://github.com/user-attachments/assets/ade26e97-8feb-4dd6-b5a6-6142f1eb1680
 ![1002-6](https://github.com/user-attachments/assets/4bc21321-41dc-4fcb-8f77-296dda023610)
 
 
-소스코드 작성
+**소스코드 작성**
 
 ![1002-6-1](https://github.com/user-attachments/assets/e2754629-d9c1-41ed-8466-b21679df3f73)
 
