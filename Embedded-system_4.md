@@ -112,3 +112,82 @@
 ***
 
 ### Raspberry Pi 실습
+
+1. 라즈베리파이 연결 후 Programming -> Thonny 실행
+
+![1002-1](https://github.com/user-attachments/assets/3f7c1134-8887-486b-bc53-3b8b6910c864)
+
+2. Thonny 실행 후 회로 구성 ->  코드 입력 -> Run  -> 결과 확인
+
+![1002-3](https://github.com/user-attachments/assets/b33a183d-543d-43ac-ad06-32e859f3b2d8)
+
+
+![1002-2](https://github.com/user-attachments/assets/fd3305fc-d9de-438b-9147-61bd8cf0c130)
+
+결과
+
+https://github.com/user-attachments/assets/4ed19847-9f42-470c-a187-e233e9182cf7
+
+
+
+***
+
+
+### 실습2-풀업(Pull-up) 
+
+* 플로팅(floating)현상
+    * 저항을 사용하지 않아서 신호가 0(LOW)와 1(HIGH) 사이에 애매한 위치에 떠 있어 발생하는 현상.
+    * 플로팅 현상을 없애기 위해 풀업 저항 또는 풀다운 저항을 사용해야함.
+
+* 풀업 저항
+    * 저항을 전원쪽에 붙여줘서 플로팅 현상을 해결하는 방법.
+
+![1002-4](https://github.com/user-attachments/assets/139662e7-a40c-4785-8c29-d6b79e0aab16)
+
+* 스위치가 열려(off)있을 때
+    * 전류의 방향 : 전원 → IO핀
+    * IO 핀의 값 : HIGH(1)
+* 스위치가 닫혀(on)있을 때
+    * 전류의 방향 : SWITCH 그라운드 쪽으로.
+    * IO핀의 값 : LOW(0)$
+
+** 회로 구성**
+
+![KakaoTalk_20241002_204624094](https://github.com/user-attachments/assets/0a11b5d5-b1bb-4533-afe0-9da271bd4afd)
+
+
+소스 코드 작성
+
+![1002-5](https://github.com/user-attachments/assets/206752e4-e58e-4ee7-93b0-ceb49c84a040)
+
+
+https://github.com/user-attachments/assets/ade26e97-8feb-4dd6-b5a6-6142f1eb1680
+
+
+
+### 실습3 - 풀다운 (Pull-down)
+* 풀다운 저항
+    * 저항을 그라운드쪽에 붙여줘서 플로팅 현상을 해결하는 방법.
+
+![화면 캡처 2024-10-02 214044](https://github.com/user-attachments/assets/475249f3-c275-4a54-b503-69e45d7f9747)
+
+
+* 스위치가 열려(off) 있을 때
+    * 전류 방향 : IO핀 → 그라운드
+    * INPUT의 값 : LOW(0)
+* 스위치가 닫혀(on) 있을 때
+    * 전류 방향 : 전원 → IO핀
+    * INPUT의 값 : HIGH(1)
+
+**회로 구성**
+
+![1002-6](https://github.com/user-attachments/assets/4bc21321-41dc-4fcb-8f77-296dda023610)
+
+
+소스코드 작성
+
+![1002-6-1](https://github.com/user-attachments/assets/e2754629-d9c1-41ed-8466-b21679df3f73)
+
+
+https://github.com/user-attachments/assets/4aac9f24-ade9-4629-bac8-ab92f1de00b6
+
