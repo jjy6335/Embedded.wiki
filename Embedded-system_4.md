@@ -151,7 +151,7 @@ https://github.com/user-attachments/assets/4ed19847-9f42-470c-a187-e233e9182cf7
     * 전류의 방향 : SWITCH 그라운드 쪽으로.
     * IO핀의 값 : LOW(0)$
 
-** 회로 구성**
+**회로 구성**
 
 ![KakaoTalk_20241002_204624094](https://github.com/user-attachments/assets/0a11b5d5-b1bb-4533-afe0-9da271bd4afd)
 
