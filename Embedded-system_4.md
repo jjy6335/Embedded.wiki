@@ -52,3 +52,63 @@
 
 * 트랜지스터: 전류를 증폭하거나 스위치 역할을 하는 능동 소자. 
 * 기본적으로 베이스(B), 컬렉터(C), 이미터(E)의 세 단자를 가지고 있으며, 입력 신호에 따라 출력 전류를 조절할 수 있음. ex) 증폭기 및 디지털 회로에서 사용.
+
+
+***
+### Raspberry Pi GPIO & 통신 프로토콜
+### 1. GPIO (General Purpose Input/Output)
+* 범용 입출력 핀으로, 전자 회로와 상호작용하며, 디지털 신호를 입력받거나 출력할 수 있는 핀.
+
+**GPIO 핀 설명**
+* Physical Pin Numbering: 실제 보드의 핀 번호
+* BCM Numbering: Broadcom SoC에서 정의된 핀 번호
+* 전원 핀: 3.3V 및 5V 전원 공급 핀
+* GND (접지) 핀: 접지용 핀
+
+**GPIO 핀 기능**
+* 입력: 스위치 같은 외부 장치로부터 신호 입력
+* 출력: LED 같은 장치 제어
+* PWM (Pulse Width Modulation): 서보 모터의 속도 및 위치 제어
+* 통신 프로토콜 지원: I2C, SPI, UART 통신 지원
+
+**GPIO 제어 방법**
+* Python의 RPi.GPIO 라이브러리를 사용하여 GPIO 핀을 제어할 수 있음.
+* C/C++, Scratch, Node.js 등 다양한 언어로도 제어 가능
+
+### 2. I2C, SPI, UART 통신 프로토콜
+**I2C (Inter-Integrated Circuit)**
+* I2C는 마스터-슬레이브 방식의 양방향 통신 프로토콜.
+* 두 개의 라인(SDA, SCL)만 사용하여 여러 장치를 연결할 수 있음.
+* 주로 온도 센서, RTC(Real-Time Clock), LCD 디스플레이 등에서 사용.
+
+**SPI (Serial Peripheral Interface)**
+* SPI는 마스터-슬레이브 방식의 동기식 통신 프로토콜로, 매우 빠른 데이터 전송이 가능.
+* 4개의 주요 핀을 사용하며, 각각의 슬레이브 장치는 CS(Chip Select) 핀을 통해 선택.
+    * MOSI (Master Out Slave In): 마스터에서 슬레이브로 데이터 전송
+    * MISO (Master In Slave Out): 슬레이브에서 마스터로 데이터 전송
+    * SCK (Serial Clock): 마스터가 제공하는 클럭 신호
+    * CS (Chip Select): 슬레이브 장치를 선택
+* 고해상도 디스플레이, SD 카드, DAC(디지털-아날로그 변환기) 등에 주로 사용.
+
+**UART (Universal Asynchronous Receiver-Transmitter)**
+* UART는 비동기식 직렬 통신 프로토콜.
+* 1:1 통신을 지원하며 마스터-슬레이브 구조가 없음.
+* TX(전송), RX(수신) 두 개의 핀만 사용하여 통신하며, 시리얼 콘솔, GPS 모듈, 블루투스 모듈 등에 활용.
+
+### 3. PCIe(Peripheral Component Interconnect Express)
+* 고속 데이터 전송을 위한 직렬 통신 인터페이스.
+* 컴퓨터와 외부 하드웨어 장치 간의 연결을 가능하게 함.
+**특징**
+* 고속 데이터 전송
+    * PCIe는 다른 인터페이스(예: PCI 또는 AGP)보다 훨씬 빠른 데이터 전송 속도를 제공.
+    * 데이터 전송 속도는 버스의 세대와 레인 수에 따라 다름.
+* 직렬 통신
+    * PCIe는 병렬 방식이 아닌 직렬 통신 방식을 사용하여 데이터 전송 중 발생할 수 있는 전기적 간섭을 최소화.
+* 확장성
+    * PCIe 슬롯은 x1, x4, x8, x16 등 다양한 레인 구성을 지원하여 다양한 장치와 연결할 수 있음.
+* 호환성
+    * 이전 세대의 PCIe 장치와도 호환성이 뛰어나, 오래된 장치도 최신 마더보드에서 사용할 수 있음.
+
+***
+
+### Raspberry Pi 실습
