@@ -60,6 +60,9 @@
 * 범용 입출력 핀으로, 전자 회로와 상호작용하며, 디지털 신호를 입력받거나 출력할 수 있는 핀.
 
 **GPIO 핀 설명**
+
+![gpio](https://github.com/user-attachments/assets/583db0eb-16cb-4b77-9e6b-5959b0db8b7f)
+
 * Physical Pin Numbering: 실제 보드의 핀 번호
 * BCM Numbering: Broadcom SoC에서 정의된 핀 번호
 * 전원 핀: 3.3V 및 5V 전원 공급 핀
@@ -77,11 +80,17 @@
 
 ### 2. I2C, SPI, UART 통신 프로토콜
 **I2C (Inter-Integrated Circuit)**
+
+![i2c](https://github.com/user-attachments/assets/1913e0e2-9188-4703-aebe-16c6d124892d)
+
 * I2C는 마스터-슬레이브 방식의 양방향 통신 프로토콜.
 * 두 개의 라인(SDA, SCL)만 사용하여 여러 장치를 연결할 수 있음.
 * 주로 온도 센서, RTC(Real-Time Clock), LCD 디스플레이 등에서 사용.
 
 **SPI (Serial Peripheral Interface)**
+
+![spi](https://github.com/user-attachments/assets/ae3c5da0-f339-40bf-bfbc-7df1b1ced651)
+
 * SPI는 마스터-슬레이브 방식의 동기식 통신 프로토콜로, 매우 빠른 데이터 전송이 가능.
 * 4개의 주요 핀을 사용하며, 각각의 슬레이브 장치는 CS(Chip Select) 핀을 통해 선택.
     * MOSI (Master Out Slave In): 마스터에서 슬레이브로 데이터 전송
