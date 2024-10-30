@@ -43,9 +43,67 @@
 `sudo apt-get install -y libgpiod-dev`
 
 
+**가상 환경 생성 및 활성화**
+
+`python3 -m venv ~/dht11_env`
+
+`source ~/dht11_env/bin/activate`
+
+
+**라이브러리 설치**
+
+`pip3 install adafruit-circuitpython-dht`
+
+
+### 하드웨어 연결
+DHT11 센서와 라즈베리 파이 연결 구성
+* 센서 VCC: 1번 핀 (3.3V)
+* 센서 GND: 6번 핀 (Ground)
+* 센서 DAT: 7번 핀 (GPIO 4)
+
+![3](https://github.com/user-attachments/assets/14b3c2a8-e16c-4899-8f07-05b1cd16c6aa)
 
 
 
+### 소프트웨어 구현
+DHT11 센서 데이터 읽기 Python 코드
+![1](https://github.com/user-attachments/assets/69939490-3c49-4fba-a8bc-102d23a9a8db)
 
+### 실행 결과
+![2](https://github.com/user-attachments/assets/d8e73865-78ba-49e4-a044-ec4272b8fcff)
+
+
+***
+
+### Node-RED GPIO 실습
+### Node-RED 설치 및 설정
+**최신 Node.js와 Node-RED 설치**
+
+`bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`
+
+![4](https://github.com/user-attachments/assets/076a714f-2d32-4ef8-829d-92218aefbd2f)
+
+### Node-RED 실행
+
+![5](https://github.com/user-attachments/assets/65945898-cc94-45c6-885f-b3e67d5940f8)
+
+### GPIO 제어 노드 설치
+pi-gpio 라이브러리 설치
+`cd ~/.node-red`
+
+`npm install node-red-node-pi-gpio`
+
+**Node-RED 팔레트에서 iiot2k/node-red-gpiox 설치**
+
+![6](https://github.com/user-attachments/assets/304ecc7c-2f76-4096-95ea-244c3abc6fda)
+
+### 플로우 구성 및 테스트
+Injection 노드 설정 (Boolean 타입, 0/1 신호)
+
+1 (ON) 신호 주입 시:
+![image](https://github.com/user-attachments/assets/d72aa723-da55-4db4-885a-096067354560)
+
+0 (OFF) 신호 주입 시:
+![image](https://github.com/user-attachments/assets/e319bd67-03c3-4360-9a5d-0a62ef07ed9f)
 
 
