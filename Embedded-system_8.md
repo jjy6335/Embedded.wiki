@@ -27,8 +27,10 @@
 
 ![11](https://github.com/user-attachments/assets/74199505-8e09-4786-8462-cbdcf8bb2244)
 
-노드 확인
+### 노드 확인
 
 ![image](https://github.com/user-attachments/assets/6b412c1f-0f5a-4412-9df1-a14941e55e28)
 
+### 데이터베이스 연결 설정
+![image](https://github.com/user-attachments/assets/9a516823-5a53-4911-8df5-16d374f403da)
 
