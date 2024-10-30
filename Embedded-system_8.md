@@ -16,6 +16,7 @@
 ![9](https://github.com/user-attachments/assets/b7655503-dcb9-44f5-a6e2-f2634fb37196)
 
 
+
 ### 사용자 생성 및 권한 설정
 ![10](https://github.com/user-attachments/assets/bd29f30b-2e97-460f-bf1b-6b2604b68912)
 
@@ -26,6 +27,8 @@
 
 ![11](https://github.com/user-attachments/assets/74199505-8e09-4786-8462-cbdcf8bb2244)
 
+노드 확인
 
+![image](https://github.com/user-attachments/assets/6b412c1f-0f5a-4412-9df1-a14941e55e28)
 
 
