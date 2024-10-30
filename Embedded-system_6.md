@@ -20,13 +20,27 @@
 
 
 ### DHT11 온습도 센서 실습
-1. 실습 환경 구성
+**1. 실습 환경 구성**
 
+`sudo apt-get update`
 
+`sudo apt-get upgrade`
 
+**Adafruit Python DHT 라이브러리 설치**
 
+홈 디렉토리에서 라이브러리 클론
 
+`git clone https://github.com/adafruit/Adafruit_Python_DHT.git`
 
+**설치 스크립트 실행**
+
+`cd Adafruit_Python_DHT`
+
+`sudo python setup.py install`
+
+**libgpiod 설치**
+
+`sudo apt-get install -y libgpiod-dev`
 
 
 
