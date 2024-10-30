@@ -17,7 +17,19 @@
     * Node-RED는 이러한 데이터를 처리하여 실시간으로 대시보드에 출력
 
 ###  Raspberry Pi와 Node-RED에서 DHT11 설정
+**DHT 센서 라이브러리 설치**
+
+`sudo npm install --unsafe-perm -g node-dht-sensor`
+
+`sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor`
+
+**대시보드 노드 설치**
+`node-red-dashboard`
+
+![image](https://github.com/user-attachments/assets/2fa74a72-b57a-4f16-997c-0e81b4d6fe11)
 
 
+![7](https://github.com/user-attachments/assets/bae860f7-838d-47bc-bec6-8373d9d4a747)
 
 
+![image](https://github.com/user-attachments/assets/d6f06a01-d4b5-4dff-8f31-a18a6fb140f0)
