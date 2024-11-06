@@ -36,6 +36,7 @@
 ### 전체 노드 구성도
 ![image](https://github.com/user-attachments/assets/65549cf2-dc57-4778-b886-a8e53c50a4c3)
 
-
+추후에 다시 해보겠습니다
+![image](https://github.com/user-attachments/assets/27fa272b-8ecb-41b7-844a-f298ac45184a)
 
 
