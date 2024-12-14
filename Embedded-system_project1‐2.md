@@ -2,7 +2,7 @@
 
 1. 먼저 `https://openweathermap.org/` -> 가입
 
-2. 가입된 계정으로 로그인 후 계정 -> My API Keys
+2. 가입된 계정으로 로그인 후 계정 -> `My API Keys`
 
 ![image](https://github.com/user-attachments/assets/3bc09814-3229-4363-9e4b-c62f90e9e915)
 
