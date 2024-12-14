@@ -15,7 +15,9 @@
 
 4. 터미널에서 설정 파일 열기
 
-`geany MagicMirror/config/config.js`
+``` 
+geany MagicMirror/config/config.js 
+```
 
 
 5. [config.js](https://drive.google.com/file/d/1sC5OhlHUg6ft6manzTRRZR6nrnW6Unxn/view?pli=1) 내용을 복사하여 붙여넣기
@@ -37,28 +39,61 @@
 
 *  코드 추가 작성 -> ` apiVersion: "2.5",` 
 
+***
+
 ### 4. 구글 캘린더 연동
-크롬에서 Google 캘린더 열기
-왼쪽 '내 캘린더' 아래 캘린더 설정 열기
-'비공개 주소' 복사
-라즈베리파이 터미널에서 설정 파일 열기:
+
+4-1. 크롬에서 Google 캘린더 열기
+
+4-2.왼쪽 '내 캘린더' 아래 `캘린더 설정` 열기
+
+4-3.'비공개 주소' 복사
+
+![image](https://github.com/user-attachments/assets/71cc8690-8846-4828-af2b-d5dc49f883e1)
+
+
+4-4.라즈베리파이 터미널에서 설정 파일 열기
+```
 geany MagicMirror/config/config.js
-calendar 부분에서 header를 ‘김한규 님의 일정’으로 수정
-url에 복사한 캘린더 주소 붙여넣기
-5. 달력 추가
-모듈 디렉토리로 이동:
+```
+
+4-5.calendar 부분에서 header를 ‘`원하는 이름`’으로 수정
+4-6.url에 복사한 캘린더 주소 붙여넣기
+
+***
+
+### 5. 달력 추가
+
+5-1. 모듈 디렉토리로 이동
+```
 cd ~/MagicMirror/modules
-월간 달력 모듈 복제:
+```
+5-2. 월간 달력 모듈 복제
+```
 git clone https://github.com/PalatinCoder/MMM-MonthCalendar.git
-모듈 디렉토리로 이동:
+```
+5-3. 모듈 디렉토리로 이동
+```
 cd MMM-MonthCalendar
-의존성 설치:
+```
+5-4. 의존성 설치
+```
 npm install
-홈 디렉토리로 이동:
+```
+5-5. 홈 디렉토리로 이동
+```
 cd ~
-설정 파일 열기:
+```
+5-6. 설정 파일 열기
+```
 geany MagicMirror/config/config.js
-calendar 모듈 바로 위에 다음 내용 추가:
+```
+5-7. calendar 모듈 바로 위에 다음 내용 추가
+
+![image](https://github.com/user-attachments/assets/8a2297ec-2fff-4494-9595-e3275c37b0f2)
+
+
+```
 {
     module: 'MMM-MonthCalendar',
     position: "top_left",
@@ -68,3 +103,7 @@ calendar 모듈 바로 위에 다음 내용 추가:
         showAdjacentMonths: true
     }
 },
+```
+### 결과화면
+
+![image](https://github.com/user-attachments/assets/e80fdb25-ee37-4f72-9d16-77d11964b97a)
