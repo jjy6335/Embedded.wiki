@@ -26,6 +26,7 @@ geany MagicMirror/config/config.js
 
  1-7. 여러개를 쓰고싶으면 {} 로 구분
 
+
 ### 2. 미세먼지 모듈
 
 2-1 도시 이름 검색
@@ -33,6 +34,13 @@ geany MagicMirror/config/config.js
 * https://aqicn.org/search 에 방문하여 도시 이름 검색.
 
 * URL에서 city/ 뒤의 주소를 복사하여 저장.
+
+### 결과화면
+
+![image](https://github.com/user-attachments/assets/399a062e-dd0a-4ae9-8747-e131096ac4e4)
+
+
+***
 
 ### 3. 미세먼지 모듈 설치
 3-1. 터미널에서
