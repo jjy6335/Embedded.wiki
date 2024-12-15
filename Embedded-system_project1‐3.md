@@ -8,23 +8,37 @@
 
 ### 2. 미세먼지 모듈 설치
 2-1. 터미널에서
+``` 
  cd ~/MagicMirror/modules
+``` 
 2-2. 
+``` 
 git clone https://github.com/CFenner/MMM-AirQuality
+``` 
 2-3. 
+``` 
 cd MMM-AirQuality
-2-4. 
+``` 
+2-4.  설치
+``` 
 npm install
+``` 
 2-5.  홈화면으로 이동
+``` 
 cd ~  
-2-5. 터미널에서 
+``` 
+2-5. 코드 수정
+``` 
 geany MagicMirror/config/config.js
+``` 
 2-6. 97번째 줄을 비우고
+``` 
  {
   module: 'MMM-AirQuality',
   position: 'top_right',
   config: {
-   location: 'seoul',
+   location: 'korea/gyeonggi/suwon-si',
    lang: "kr"
   }
  },
+``` 
