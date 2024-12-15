@@ -42,3 +42,6 @@ geany MagicMirror/config/config.js
   }
  },
 ``` 
+### 결과화면
+
+![image](https://github.com/user-attachments/assets/9065afe2-4130-429a-b326-88c6eb4619b9)
